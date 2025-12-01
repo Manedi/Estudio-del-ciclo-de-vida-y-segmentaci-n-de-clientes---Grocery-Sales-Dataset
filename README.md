@@ -1,0 +1,1 @@
+# Estudio-del-ciclo-de-vida-y-segmentaci-n-de-clientes---Grocery-Sales-Dataset
